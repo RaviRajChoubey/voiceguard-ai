@@ -1,0 +1,89 @@
+{
+  "hardware_and_assumptions": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.5",
+    "cpu_count": 12,
+    "total_ram_gb": 15.68,
+    "timestamp_utc": "2026-12-05T18:52:37.523666+00:00",
+    "dataset_note": "Synthetic benchmark generated via data/synthetic/generator.py (seed=42), fallback deterministic+semantic mode."
+  },
+  "benchmarks": [
+    {
+      "mode": "engine_single_process",
+      "call_count": 1000,
+      "workers": 1,
+      "total_time_sec": 0.4246,
+      "calls_per_second": 2355.37,
+      "projected_daily_capacity": 203503558,
+      "p50_latency_ms": 0.3629,
+      "p95_latency_ms": 0.6569,
+      "p99_latency_ms": 0.9875,
+      "parent_cpu_user_sys_sec": 0.438,
+      "parent_rss_memory_mb": 268.08,
+      "quality_vs_synthetic_ground_truth": {
+        "true_positives": 422,
+        "false_positives": 0,
+        "true_negatives": 565,
+        "false_negatives": 13,
+        "precision": 1.0,
+        "recall": 0.9701,
+        "false_positive_rate": 0.0
+      }
+    },
+    {
+      "mode": "engine_single_process",
+      "call_count": 10000,
+      "workers": 1,
+      "total_time_sec": 4.1995,
+      "calls_per_second": 2381.24,
+      "projected_daily_capacity": 205738989,
+      "p50_latency_ms": 0.3619,
+      "p95_latency_ms": 0.6407,
+      "p99_latency_ms": 1.7206,
+      "parent_cpu_user_sys_sec": 4.125,
+      "parent_rss_memory_mb": 268.39,
+      "quality_vs_synthetic_ground_truth": {
+        "true_positives": 4094,
+        "false_positives": 0,
+        "true_negatives": 5811,
+        "false_negatives": 95,
+        "precision": 1.0,
+        "recall": 0.9773,
+        "false_positive_rate": 0.0
+      }
+    },
+    {
+      "mode": "engine_single_process",
+      "call_count": 100000,
+      "workers": 1,
+      "total_time_sec": 66.1745,
+      "calls_per_second": 1511.16,
+      "projected_daily_capacity": 130563926,
+      "p50_latency_ms": 0.5443,
+      "p95_latency_ms": 1.2154,
+      "p99_latency_ms": 2.3096,
+      "parent_cpu_user_sys_sec": 62.516,
+      "parent_rss_memory_mb": 271.73,
+      "quality_vs_synthetic_ground_truth": {
+        "true_positives": 40787,
+        "false_positives": 0,
+        "true_negatives": 58193,
+        "false_negatives": 1020,
+        "precision": 1.0,
+        "recall": 0.9756,
+        "false_positive_rate": 0.0
+      }
+    },
+    {
+      "mode": "end_to_end_sqlite_wal_transactional",
+      "call_count": 1000,
+      "total_time_sec": 20.1684,
+      "calls_per_second": 49.58,
+      "projected_daily_capacity": 4283930,
+      "p50_latency_ms": 14.9339,
+      "p95_latency_ms": 43.5674,
+      "p99_latency_ms": 68.9781,
+      "rss_memory_mb": 278.18
+    }
+  ]
+}

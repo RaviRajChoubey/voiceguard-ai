@@ -1,0 +1,35 @@
+{
+  "timestamp_utc": "2026-12-06T00:57:48.281421+00:00",
+  "scenarios": [
+    {
+      "scenario": "worker_restart_mid_workload",
+      "status": "RECOVERED",
+      "accepted": 200,
+      "analyzed_in_db": 200,
+      "failed_in_db": 0,
+      "pending_after_wait": 0,
+      "worker_restart_healthy_sec": 28.258,
+      "audit_verified": true
+    },
+    {
+      "scenario": "redis_restart_between_workloads",
+      "status": "RECOVERED",
+      "redis_restart_healthy_sec": 5.208,
+      "accepted": 100,
+      "analyzed_in_db": 100,
+      "failed_in_db": 0,
+      "audit_verified": true
+    },
+    {
+      "scenario": "backend_restart_idempotent_replay",
+      "status": "RECOVERED",
+      "backend_restart_sec": 7.721,
+      "health_wait_sec": 3.969,
+      "replay_accepted": 0,
+      "replay_duplicates": 50,
+      "total_in_db": 100,
+      "analyzed_in_db": 100,
+      "audit_verified": true
+    }
+  ]
+}

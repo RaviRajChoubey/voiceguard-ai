@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.db-wal
+*.db-shm
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+playwright-report/
+test-results/
+frontend/test-results/
+
+# Env & Local Artifacts
+.env
+.env.*
+!.env.example
+*.log
+*.migrate.lock
+benchmarks/results/*.tmp
+data/synthetic/*.jsonl

@@ -1,0 +1,7 @@
+docker_worker_containers,total_worker_processes,submitted,accepted,rejected,duplicates,analyzed_in_db,failed_in_db,findings_created,escalations_created,ingestion_elapsed_sec,total_elapsed_sec,ingestion_throughput_cps,completed_processing_throughput_cps,worker_proc_p50_ms,worker_proc_p95_ms,worker_proc_p99_ms,queue_plus_worker_p50_ms,queue_plus_worker_p95_ms,queue_plus_worker_p99_ms,audit_verified
+1,4,1000,1000,0,0,1000,0,950,388,33.2525,36.0087,30.07,27.77,14.82,19.521,21.762,44.16,61.809,71.231,True
+1,4,5000,5000,0,0,5000,0,5107,2039,163.9543,167.0691,30.5,29.93,13.99,19.5,22.68,42.277,62.825,74.88,True
+1,4,10000,10000,0,0,10000,0,10311,4103,331.6752,334.7273,30.15,29.88,14.18,20.04,23.95,42.558,64.252,80.538,True
+2,8,1000,1000,0,0,1000,0,950,388,27.5957,29.7003,36.24,33.67,11.915,16.152,17.801,36.091,51.47,60.214,True
+2,8,5000,5000,0,0,5000,0,5107,2039,137.7203,140.0847,36.31,35.69,11.89,15.78,18.201,35.778,50.998,59.648,True
+2,8,10000,10000,0,0,10000,0,10311,4103,295.5868,298.8612,33.83,33.46,12.6,17.55,20.41,38.162,56.397,67.227,True

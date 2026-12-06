@@ -1,0 +1,42 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-06T00:04:54.824228+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.5",
+    "host_logical_cpus": 12,
+    "host_ram_gb": 15.68,
+    "host_available_ram_gb": 1.77,
+    "docker_vm": "CPUs=12 MemBytes=2057355264"
+  },
+  "C_http_ingestion": {
+    "suite": "C_http_ingestion",
+    "single_rest": {
+      "submitted_total": 130,
+      "accepted": 100,
+      "duplicates": 15,
+      "rejected": 15,
+      "elapsed_sec": 3.0095,
+      "accepted_calls_per_sec": 33.23,
+      "p50_ms": 27.7273,
+      "p95_ms": 35.5076,
+      "p99_ms": 38.6804
+    },
+    "bulk_rest_1k": {
+      "submitted": 1000,
+      "accepted": 1000,
+      "duplicates": 0,
+      "rejected": 0,
+      "elapsed_sec": 25.6779,
+      "http_accepted_calls_per_sec": 38.94,
+      "batch_latencies_ms": [
+        12939.51,
+        12736.82
+      ]
+    },
+    "cleanup": {
+      "deleted_calls": 1110,
+      "audit_verified": true,
+      "audit_total_events": 3152
+    }
+  }
+}

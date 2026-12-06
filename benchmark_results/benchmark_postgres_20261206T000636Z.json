@@ -1,0 +1,31 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-06T00:05:56.433430+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.5",
+    "host_logical_cpus": 12,
+    "host_ram_gb": 15.68,
+    "host_available_ram_gb": 1.56,
+    "docker_vm": "CPUs=12 MemBytes=2057355264"
+  },
+  "B_postgres_transactional": {
+    "suite": "B_postgres_transactional",
+    "result": {
+      "category": "B_postgres_transactional",
+      "database_dialect": "postgresql",
+      "warmup_calls": 25,
+      "call_count": 1000,
+      "analyzed_verified_in_db": 1000,
+      "findings_created": 1131,
+      "escalations_created": 433,
+      "transaction_failures": 0,
+      "elapsed_sec": 31.318,
+      "calls_per_second": 31.93,
+      "p50_commit_ms": 29.056,
+      "p95_commit_ms": 49.547,
+      "p99_commit_ms": 59.983,
+      "audit_verified": true,
+      "audit_total_events": 5635
+    }
+  }
+}

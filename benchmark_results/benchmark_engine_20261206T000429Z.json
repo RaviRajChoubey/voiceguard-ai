@@ -1,0 +1,155 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-06T00:03:37.193985+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.5",
+    "host_logical_cpus": 12,
+    "host_ram_gb": 15.68,
+    "host_available_ram_gb": 1.41
+  },
+  "A_engine_only": {
+    "suite": "A_engine_only",
+    "results": [
+      {
+        "category": "A_engine_only",
+        "call_count": 1000,
+        "repetitions": 3,
+        "warmup_calls": 100,
+        "mean_calls_per_second": 2912.73,
+        "min_calls_per_second": 2617.08,
+        "max_calls_per_second": 3081.06,
+        "median_p50_ms": 0.2976,
+        "median_p95_ms": 0.6717,
+        "median_p99_ms": 1.0019,
+        "runs": [
+          {
+            "repetition": 1,
+            "call_count": 1000,
+            "elapsed_sec": 0.3289,
+            "calls_per_second": 3040.05,
+            "p50_ms": 0.2976,
+            "p95_ms": 0.575,
+            "p99_ms": 1.0019,
+            "cpu_sec": 0.328,
+            "rss_mb": 235.59,
+            "precision": 1.0,
+            "recall": 0.976,
+            "fpr": 0.0
+          },
+          {
+            "repetition": 2,
+            "call_count": 1000,
+            "elapsed_sec": 0.3821,
+            "calls_per_second": 2617.08,
+            "p50_ms": 0.2983,
+            "p95_ms": 0.896,
+            "p99_ms": 1.4313,
+            "cpu_sec": 0.391,
+            "rss_mb": 235.62,
+            "precision": 1.0,
+            "recall": 0.976,
+            "fpr": 0.0
+          },
+          {
+            "repetition": 3,
+            "call_count": 1000,
+            "elapsed_sec": 0.3246,
+            "calls_per_second": 3081.06,
+            "p50_ms": 0.293,
+            "p95_ms": 0.6717,
+            "p99_ms": 1.0002,
+            "cpu_sec": 0.328,
+            "rss_mb": 235.63,
+            "precision": 1.0,
+            "recall": 0.976,
+            "fpr": 0.0
+          }
+        ]
+      },
+      {
+        "category": "A_engine_only",
+        "call_count": 10000,
+        "repetitions": 3,
+        "warmup_calls": 100,
+        "mean_calls_per_second": 3050.81,
+        "min_calls_per_second": 2917.31,
+        "max_calls_per_second": 3167.54,
+        "median_p50_ms": 0.2944,
+        "median_p95_ms": 0.6209,
+        "median_p99_ms": 1.439,
+        "runs": [
+          {
+            "repetition": 1,
+            "call_count": 10000,
+            "elapsed_sec": 3.2599,
+            "calls_per_second": 3067.59,
+            "p50_ms": 0.2942,
+            "p95_ms": 0.6209,
+            "p99_ms": 1.4279,
+            "cpu_sec": 3.219,
+            "rss_mb": 235.93,
+            "precision": 1.0,
+            "recall": 0.9777,
+            "fpr": 0.0
+          },
+          {
+            "repetition": 2,
+            "call_count": 10000,
+            "elapsed_sec": 3.4278,
+            "calls_per_second": 2917.31,
+            "p50_ms": 0.2977,
+            "p95_ms": 0.6367,
+            "p99_ms": 1.439,
+            "cpu_sec": 3.359,
+            "rss_mb": 236.21,
+            "precision": 1.0,
+            "recall": 0.9777,
+            "fpr": 0.0
+          },
+          {
+            "repetition": 3,
+            "call_count": 10000,
+            "elapsed_sec": 3.157,
+            "calls_per_second": 3167.54,
+            "p50_ms": 0.2944,
+            "p95_ms": 0.5776,
+            "p99_ms": 1.4599,
+            "cpu_sec": 3.062,
+            "rss_mb": 236.21,
+            "precision": 1.0,
+            "recall": 0.9777,
+            "fpr": 0.0
+          }
+        ]
+      },
+      {
+        "category": "A_engine_only",
+        "call_count": 100000,
+        "repetitions": 1,
+        "warmup_calls": 100,
+        "mean_calls_per_second": 2513.66,
+        "min_calls_per_second": 2513.66,
+        "max_calls_per_second": 2513.66,
+        "median_p50_ms": 0.3471,
+        "median_p95_ms": 0.7525,
+        "median_p99_ms": 1.6205,
+        "runs": [
+          {
+            "repetition": 1,
+            "call_count": 100000,
+            "elapsed_sec": 39.7826,
+            "calls_per_second": 2513.66,
+            "p50_ms": 0.3471,
+            "p95_ms": 0.7525,
+            "p99_ms": 1.6205,
+            "cpu_sec": 38.969,
+            "rss_mb": 241.2,
+            "precision": 1.0,
+            "recall": 0.9757,
+            "fpr": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

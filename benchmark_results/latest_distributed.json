@@ -1,0 +1,598 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-06T00:33:47.842803+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.5",
+    "host_logical_cpus": 12,
+    "host_ram_gb": 15.68,
+    "host_available_ram_gb": 1.01,
+    "docker_vm": "CPUs=12 MemBytes=2057355264"
+  },
+  "D_fullstack_distributed": {
+    "suite": "D_fullstack_distributed",
+    "results": [
+      {
+        "category": "D_fullstack_distributed",
+        "run_tag": "BENCH-DIST-W1-1000-ce2491",
+        "docker_worker_containers": 1,
+        "celery_concurrency_per_worker": 4,
+        "total_worker_processes": 4,
+        "submitted": 1000,
+        "accepted": 1000,
+        "rejected": 0,
+        "duplicates": 0,
+        "analyzed_in_db": 1000,
+        "failed_in_db": 0,
+        "findings_created": 950,
+        "escalations_created": 388,
+        "ingestion_elapsed_sec": 33.2525,
+        "total_elapsed_sec": 36.0087,
+        "ingestion_throughput_cps": 30.07,
+        "completed_processing_throughput_cps": 27.77,
+        "worker_proc_p50_ms": 14.82,
+        "worker_proc_p95_ms": 19.521,
+        "worker_proc_p99_ms": 21.762,
+        "queue_plus_worker_p50_ms": 44.16,
+        "queue_plus_worker_p95_ms": 61.809,
+        "queue_plus_worker_p99_ms": 71.231,
+        "audit_verified": true,
+        "audit_total_events_after": 62805,
+        "docker_stats_pre": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.12%",
+            "mem_usage": "292.4MiB / 1.916GiB",
+            "mem_pct": "14.90%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "12.8MiB / 1.916GiB",
+            "mem_pct": "0.65%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.25%",
+            "mem_usage": "104.1MiB / 1.916GiB",
+            "mem_pct": "5.30%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.02%",
+            "mem_usage": "165.2MiB / 1.916GiB",
+            "mem_pct": "8.42%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "1.03%",
+            "mem_usage": "30.68MiB / 1.916GiB",
+            "mem_pct": "1.56%"
+          }
+        ],
+        "docker_stats_post": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "38.11%",
+            "mem_usage": "360MiB / 1.916GiB",
+            "mem_pct": "18.35%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "13.02MiB / 1.916GiB",
+            "mem_pct": "0.66%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.29%",
+            "mem_usage": "106.8MiB / 1.916GiB",
+            "mem_pct": "5.45%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.08%",
+            "mem_usage": "165.6MiB / 1.916GiB",
+            "mem_pct": "8.44%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "7.99%",
+            "mem_usage": "36.82MiB / 1.916GiB",
+            "mem_pct": "1.88%"
+          }
+        ]
+      },
+      {
+        "category": "D_fullstack_distributed",
+        "run_tag": "BENCH-DIST-W1-5000-46f764",
+        "docker_worker_containers": 1,
+        "celery_concurrency_per_worker": 4,
+        "total_worker_processes": 4,
+        "submitted": 5000,
+        "accepted": 5000,
+        "rejected": 0,
+        "duplicates": 0,
+        "analyzed_in_db": 5000,
+        "failed_in_db": 0,
+        "findings_created": 5107,
+        "escalations_created": 2039,
+        "ingestion_elapsed_sec": 163.9543,
+        "total_elapsed_sec": 167.0691,
+        "ingestion_throughput_cps": 30.5,
+        "completed_processing_throughput_cps": 29.93,
+        "worker_proc_p50_ms": 13.99,
+        "worker_proc_p95_ms": 19.5,
+        "worker_proc_p99_ms": 22.68,
+        "queue_plus_worker_p50_ms": 42.277,
+        "queue_plus_worker_p95_ms": 62.825,
+        "queue_plus_worker_p99_ms": 74.88,
+        "audit_verified": true,
+        "audit_total_events_after": 74906,
+        "docker_stats_pre": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.12%",
+            "mem_usage": "292.4MiB / 1.916GiB",
+            "mem_pct": "14.90%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "12.8MiB / 1.916GiB",
+            "mem_pct": "0.65%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.25%",
+            "mem_usage": "104.1MiB / 1.916GiB",
+            "mem_pct": "5.30%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.02%",
+            "mem_usage": "165.2MiB / 1.916GiB",
+            "mem_pct": "8.42%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "1.03%",
+            "mem_usage": "30.68MiB / 1.916GiB",
+            "mem_pct": "1.56%"
+          }
+        ],
+        "docker_stats_post": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.13%",
+            "mem_usage": "377.4MiB / 1.916GiB",
+            "mem_pct": "19.23%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "12.85MiB / 1.916GiB",
+            "mem_pct": "0.65%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.27%",
+            "mem_usage": "119.8MiB / 1.916GiB",
+            "mem_pct": "6.11%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.22%",
+            "mem_usage": "170.4MiB / 1.916GiB",
+            "mem_pct": "8.69%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "1.00%",
+            "mem_usage": "38.57MiB / 1.916GiB",
+            "mem_pct": "1.97%"
+          }
+        ]
+      },
+      {
+        "category": "D_fullstack_distributed",
+        "run_tag": "BENCH-DIST-W1-10000-10c26d",
+        "docker_worker_containers": 1,
+        "celery_concurrency_per_worker": 4,
+        "total_worker_processes": 4,
+        "submitted": 10000,
+        "accepted": 10000,
+        "rejected": 0,
+        "duplicates": 0,
+        "analyzed_in_db": 10000,
+        "failed_in_db": 0,
+        "findings_created": 10311,
+        "escalations_created": 4103,
+        "ingestion_elapsed_sec": 331.6752,
+        "total_elapsed_sec": 334.7273,
+        "ingestion_throughput_cps": 30.15,
+        "completed_processing_throughput_cps": 29.88,
+        "worker_proc_p50_ms": 14.18,
+        "worker_proc_p95_ms": 20.04,
+        "worker_proc_p99_ms": 23.95,
+        "queue_plus_worker_p50_ms": 42.558,
+        "queue_plus_worker_p95_ms": 64.252,
+        "queue_plus_worker_p99_ms": 80.538,
+        "audit_verified": true,
+        "audit_total_events_after": 99081,
+        "docker_stats_pre": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.12%",
+            "mem_usage": "292.4MiB / 1.916GiB",
+            "mem_pct": "14.90%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "12.8MiB / 1.916GiB",
+            "mem_pct": "0.65%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.25%",
+            "mem_usage": "104.1MiB / 1.916GiB",
+            "mem_pct": "5.30%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.02%",
+            "mem_usage": "165.2MiB / 1.916GiB",
+            "mem_pct": "8.42%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "1.03%",
+            "mem_usage": "30.68MiB / 1.916GiB",
+            "mem_pct": "1.56%"
+          }
+        ],
+        "docker_stats_post": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.26%",
+            "mem_usage": "375.6MiB / 1.916GiB",
+            "mem_pct": "19.14%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "11.39MiB / 1.916GiB",
+            "mem_pct": "0.58%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.30%",
+            "mem_usage": "118MiB / 1.916GiB",
+            "mem_pct": "6.01%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.26%",
+            "mem_usage": "158.3MiB / 1.916GiB",
+            "mem_pct": "8.07%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "6.54%",
+            "mem_usage": "32.61MiB / 1.916GiB",
+            "mem_pct": "1.66%"
+          }
+        ]
+      },
+      {
+        "category": "D_fullstack_distributed",
+        "run_tag": "BENCH-DIST-W2-1000-21625a",
+        "docker_worker_containers": 2,
+        "celery_concurrency_per_worker": 4,
+        "total_worker_processes": 8,
+        "submitted": 1000,
+        "accepted": 1000,
+        "rejected": 0,
+        "duplicates": 0,
+        "analyzed_in_db": 1000,
+        "failed_in_db": 0,
+        "findings_created": 950,
+        "escalations_created": 388,
+        "ingestion_elapsed_sec": 27.5957,
+        "total_elapsed_sec": 29.7003,
+        "ingestion_throughput_cps": 36.24,
+        "completed_processing_throughput_cps": 33.67,
+        "worker_proc_p50_ms": 11.915,
+        "worker_proc_p95_ms": 16.152,
+        "worker_proc_p99_ms": 17.801,
+        "queue_plus_worker_p50_ms": 36.091,
+        "queue_plus_worker_p95_ms": 51.47,
+        "queue_plus_worker_p99_ms": 60.214,
+        "audit_verified": true,
+        "audit_total_events_after": 101523,
+        "docker_stats_pre": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-2",
+            "cpu_pct": "0.33%",
+            "mem_usage": "293.6MiB / 1.916GiB",
+            "mem_pct": "14.97%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.26%",
+            "mem_usage": "389.6MiB / 1.916GiB",
+            "mem_pct": "19.86%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "13.46MiB / 1.916GiB",
+            "mem_pct": "0.69%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.24%",
+            "mem_usage": "109.8MiB / 1.916GiB",
+            "mem_pct": "5.60%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.01%",
+            "mem_usage": "175.3MiB / 1.916GiB",
+            "mem_pct": "8.93%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "0.87%",
+            "mem_usage": "31.64MiB / 1.916GiB",
+            "mem_pct": "1.61%"
+          }
+        ],
+        "docker_stats_post": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-2",
+            "cpu_pct": "0.39%",
+            "mem_usage": "294.6MiB / 1.916GiB",
+            "mem_pct": "15.01%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "57.36%",
+            "mem_usage": "313.4MiB / 1.916GiB",
+            "mem_pct": "15.97%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "11.76MiB / 1.916GiB",
+            "mem_pct": "0.60%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.27%",
+            "mem_usage": "90.57MiB / 1.916GiB",
+            "mem_pct": "4.62%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "6.50%",
+            "mem_usage": "174.2MiB / 1.916GiB",
+            "mem_pct": "8.88%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "1.38%",
+            "mem_usage": "35.28MiB / 1.916GiB",
+            "mem_pct": "1.80%"
+          }
+        ]
+      },
+      {
+        "category": "D_fullstack_distributed",
+        "run_tag": "BENCH-DIST-W2-5000-38e467",
+        "docker_worker_containers": 2,
+        "celery_concurrency_per_worker": 4,
+        "total_worker_processes": 8,
+        "submitted": 5000,
+        "accepted": 5000,
+        "rejected": 0,
+        "duplicates": 0,
+        "analyzed_in_db": 5000,
+        "failed_in_db": 0,
+        "findings_created": 5107,
+        "escalations_created": 2039,
+        "ingestion_elapsed_sec": 137.7203,
+        "total_elapsed_sec": 140.0847,
+        "ingestion_throughput_cps": 36.31,
+        "completed_processing_throughput_cps": 35.69,
+        "worker_proc_p50_ms": 11.89,
+        "worker_proc_p95_ms": 15.78,
+        "worker_proc_p99_ms": 18.201,
+        "queue_plus_worker_p50_ms": 35.778,
+        "queue_plus_worker_p95_ms": 50.998,
+        "queue_plus_worker_p99_ms": 59.648,
+        "audit_verified": true,
+        "audit_total_events_after": 113624,
+        "docker_stats_pre": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-2",
+            "cpu_pct": "0.33%",
+            "mem_usage": "293.6MiB / 1.916GiB",
+            "mem_pct": "14.97%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.26%",
+            "mem_usage": "389.6MiB / 1.916GiB",
+            "mem_pct": "19.86%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "13.46MiB / 1.916GiB",
+            "mem_pct": "0.69%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.24%",
+            "mem_usage": "109.8MiB / 1.916GiB",
+            "mem_pct": "5.60%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.01%",
+            "mem_usage": "175.3MiB / 1.916GiB",
+            "mem_pct": "8.93%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "0.87%",
+            "mem_usage": "31.64MiB / 1.916GiB",
+            "mem_pct": "1.61%"
+          }
+        ],
+        "docker_stats_post": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-2",
+            "cpu_pct": "0.48%",
+            "mem_usage": "214.7MiB / 1.916GiB",
+            "mem_pct": "10.94%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.39%",
+            "mem_usage": "243.5MiB / 1.916GiB",
+            "mem_pct": "12.41%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "8.129MiB / 1.916GiB",
+            "mem_pct": "0.41%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.23%",
+            "mem_usage": "111.7MiB / 1.916GiB",
+            "mem_pct": "5.69%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.03%",
+            "mem_usage": "172.3MiB / 1.916GiB",
+            "mem_pct": "8.78%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "1.05%",
+            "mem_usage": "20.36MiB / 1.916GiB",
+            "mem_pct": "1.04%"
+          }
+        ]
+      },
+      {
+        "category": "D_fullstack_distributed",
+        "run_tag": "BENCH-DIST-W2-10000-13f4dc",
+        "docker_worker_containers": 2,
+        "celery_concurrency_per_worker": 4,
+        "total_worker_processes": 8,
+        "submitted": 10000,
+        "accepted": 10000,
+        "rejected": 0,
+        "duplicates": 0,
+        "analyzed_in_db": 10000,
+        "failed_in_db": 0,
+        "findings_created": 10311,
+        "escalations_created": 4103,
+        "ingestion_elapsed_sec": 295.5868,
+        "total_elapsed_sec": 298.8612,
+        "ingestion_throughput_cps": 33.83,
+        "completed_processing_throughput_cps": 33.46,
+        "worker_proc_p50_ms": 12.6,
+        "worker_proc_p95_ms": 17.55,
+        "worker_proc_p99_ms": 20.41,
+        "queue_plus_worker_p50_ms": 38.162,
+        "queue_plus_worker_p95_ms": 56.397,
+        "queue_plus_worker_p99_ms": 67.227,
+        "audit_verified": true,
+        "audit_total_events_after": 137799,
+        "docker_stats_pre": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-2",
+            "cpu_pct": "0.33%",
+            "mem_usage": "293.6MiB / 1.916GiB",
+            "mem_pct": "14.97%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.26%",
+            "mem_usage": "389.6MiB / 1.916GiB",
+            "mem_pct": "19.86%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "13.46MiB / 1.916GiB",
+            "mem_pct": "0.69%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.24%",
+            "mem_usage": "109.8MiB / 1.916GiB",
+            "mem_pct": "5.60%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.01%",
+            "mem_usage": "175.3MiB / 1.916GiB",
+            "mem_pct": "8.93%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "0.87%",
+            "mem_usage": "31.64MiB / 1.916GiB",
+            "mem_pct": "1.61%"
+          }
+        ],
+        "docker_stats_post": [
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-2",
+            "cpu_pct": "0.18%",
+            "mem_usage": "170.8MiB / 1.916GiB",
+            "mem_pct": "8.71%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-worker-1",
+            "cpu_pct": "0.35%",
+            "mem_usage": "236.4MiB / 1.916GiB",
+            "mem_pct": "12.05%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-frontend-1",
+            "cpu_pct": "0.00%",
+            "mem_usage": "6.191MiB / 1.916GiB",
+            "mem_pct": "0.32%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-backend-1",
+            "cpu_pct": "0.25%",
+            "mem_usage": "117.9MiB / 1.916GiB",
+            "mem_pct": "6.01%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-postgres-1",
+            "cpu_pct": "0.54%",
+            "mem_usage": "202.8MiB / 1.916GiB",
+            "mem_pct": "10.34%"
+          },
+          {
+            "container": "aivoiceagentsafetyinvariantverification-redis-1",
+            "cpu_pct": "6.74%",
+            "mem_usage": "21.71MiB / 1.916GiB",
+            "mem_pct": "1.11%"
+          }
+        ]
+      }
+    ]
+  }
+}
